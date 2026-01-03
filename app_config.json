@@ -1,0 +1,15 @@
+{
+  "projects_file": "projects.list.json",
+  "arrange": {
+    "max_columns": 4,
+    "max_rows": 12,
+    "screen_percent": 80,
+    "margin_percent": 17,
+    "min_width": 500,
+    "min_height": 200,
+    "max_width": 400,
+    "max_height": 400,
+    "h_align": "center",
+    "v_align": "top"
+  }
+}

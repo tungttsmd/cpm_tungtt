@@ -1,0 +1,12 @@
+{
+	"meta": {
+		"version": "1.0"
+	},
+	"projects": {
+		"example project": {
+			"name": "example project",
+			"path": "../your-project-folder",
+			"command": "cmd /c echo Hello world"
+		}
+	}
+}
